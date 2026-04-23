@@ -1,0 +1,2 @@
+t,Food,80.0
+fhhf,Shopping,93.0

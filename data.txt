@@ -1,0 +1,4 @@
+TEA,Food,70.0
+CHANDIGARH,Travel,5000.0
+HAND BAG,Shopping,799.0
+JUICE,Food,160.0
